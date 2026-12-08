@@ -1,0 +1,24 @@
+{
+  "185.220.101.7": {
+    "reputation": "malicious",
+    "tags": [
+      "tor-exit"
+    ],
+    "source": "synthetic-feed"
+  },
+  "45.155.205.9": {
+    "reputation": "malicious",
+    "tags": [
+      "tor-exit",
+      "credential-stuffing"
+    ],
+    "source": "synthetic-feed"
+  },
+  "91.240.118.4": {
+    "reputation": "malicious",
+    "tags": [
+      "tor-exit"
+    ],
+    "source": "synthetic-feed"
+  }
+}

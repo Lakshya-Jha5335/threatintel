@@ -2,7 +2,7 @@
 
 Run:  python detect.py
 Needs: data/transactions.csv (from gen_data.py)
-Outputs: data/alerts.json  (top anomalies, ranked, NO answer-key columns)
+Outputs: data/alerts.json  v(top anomalies, ranked, NO answer-key columns)
 
 No fraud rules and no labels are used for training. The is_fraud / pattern
 columns are only read at the end to print precision and recall.
